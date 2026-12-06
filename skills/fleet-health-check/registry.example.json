@@ -1,0 +1,14 @@
+{
+  "box": "my-machine",
+  "note": "What should be running on this machine. Copy to registry.json and edit. One file per machine.",
+  "ports": [
+    {"name": "Ollama", "port": 11434},
+    {"name": "n8n", "port": 5678}
+  ],
+  "jobs": [
+    {"name": "nightly backup (cron)", "script": "~/scripts/backup.sh"}
+  ],
+  "logs": [
+    {"name": "backup errors", "path": "~/logs/backup.err.log"}
+  ]
+}

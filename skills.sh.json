@@ -1,0 +1,71 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Content",
+      "description": "Turn videos, sources and builds into content, tutorials and edited video.",
+      "skills": [
+        "content-cascade",
+        "source-intel",
+        "video-teardown",
+        "tutorial-builder",
+        "edit-pipeline"
+      ]
+    },
+    {
+      "title": "Growth",
+      "description": "Research, social, affiliate, lead generation, sales and brand engines.",
+      "skills": [
+        "research-engine",
+        "social-engine",
+        "affiliate-engine",
+        "leadgen-engine",
+        "sales-engine",
+        "brand-engine",
+        "analytics-engine"
+      ]
+    },
+    {
+      "title": "Agentic OS",
+      "description": "Run your day, organize your vault, mine new skills and install an OS for clients.",
+      "skills": [
+        "ops-engine",
+        "vault-index",
+        "skill-mining",
+        "client-install-engine"
+      ]
+    },
+    {
+      "title": "Agent governance",
+      "description": "Decision trees that keep agents honest, gated and easy to hand off.",
+      "skills": [
+        "claim-evidence-check",
+        "publish-gate-decision",
+        "memory-write-router",
+        "agent-handoff-note"
+      ]
+    },
+    {
+      "title": "Engineering",
+      "description": "Read-only audits and the checks a change passes before it ships.",
+      "skills": [
+        "repo-audit",
+        "fleet-health-check",
+        "docs-drift-check",
+        "release-gate",
+        "orbit-roster-audit",
+        "rea-intake"
+      ]
+    },
+    {
+      "title": "Design",
+      "description": "Design-system rules, brand-safe design production and workspace scaffolding.",
+      "skills": [
+        "m3ta-design-cube",
+        "grokbot-design",
+        "board-operating-kit"
+      ]
+    }
+  ]
+}
