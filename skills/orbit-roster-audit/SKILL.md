@@ -1,6 +1,6 @@
 ---
 name: orbit-roster-audit
-description: Audit an agent roster (Orbit or similar) for agents that never ran, never produced a result, look stuck in "running", have no project, or share a name; propose a keep/merge/retire list. Read-only.
+description: Audit an agent roster (Orbit or similar) for agents that never ran, never produced a result, look stuck in "running", have no project, or share a name; propose a keep/merge/retire list. Read-only. Use monthly or when the agent list feels bloated.
 ---
 
 # Agent roster audit

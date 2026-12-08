@@ -3,6 +3,21 @@
   "notGrouped": "bottom",
   "groupings": [
     {
+      "title": "Self-healing & autonomy",
+      "description": "Agents that notice failures, fix what is safe, learn from receipts and earn more freedom over time.",
+      "skills": [
+        "self-heal-loop",
+        "run-receipts",
+        "skill-anneal",
+        "agent-postmortem",
+        "autonomy-ladder",
+        "connector-doctor",
+        "resume-check",
+        "routine-builder",
+        "skill-router"
+      ]
+    },
+    {
       "title": "Content",
       "description": "Turn videos, sources and builds into content, tutorials and edited video.",
       "skills": [
@@ -14,25 +29,74 @@
       ]
     },
     {
-      "title": "Growth",
-      "description": "Research, social, affiliate, lead generation, sales and brand engines.",
+      "title": "Social",
+      "description": "Hooks, trends, proven formats, personas, community and reputation.",
       "skills": [
-        "research-engine",
         "social-engine",
-        "affiliate-engine",
-        "leadgen-engine",
-        "sales-engine",
-        "brand-engine",
-        "analytics-engine"
+        "hook-lab",
+        "trend-radar",
+        "outlier-remix",
+        "persona-engine",
+        "community-engine",
+        "reputation-engine"
       ]
     },
     {
-      "title": "Agentic OS",
-      "description": "Run your day, organize your vault, mine new skills and install an OS for clients.",
+      "title": "Publishing",
+      "description": "From draft to live and measured, with disclosures, approvals and outside review.",
       "skills": [
+        "publish-pipeline",
+        "affiliate-disclosure",
+        "newsletter-ops",
+        "review-pipeline"
+      ]
+    },
+    {
+      "title": "Design",
+      "description": "Design systems, brand tokens, visual QA, asset packs and thumbnails.",
+      "skills": [
+        "m3ta-design-cube",
+        "design-token-extract",
+        "visual-qa",
+        "brand-asset-pack",
+        "thumbnail-lab",
+        "brand-engine",
+        "grokbot-design",
+        "board-operating-kit"
+      ]
+    },
+    {
+      "title": "Reverse engineering",
+      "description": "Study apps, funnels and repos from public evidence, then build your own version clean-room.",
+      "skills": [
+        "app-teardown",
+        "funnel-teardown",
+        "repo-teardown",
+        "rea-intake"
+      ]
+    },
+    {
+      "title": "Growth & sales",
+      "description": "Research, leads, offers, follow-ups and a CRM that stays current.",
+      "skills": [
+        "research-engine",
+        "leadgen-engine",
+        "sales-engine",
+        "offer-ladder-router",
+        "followup-drafter",
+        "crm-stage-sync",
+        "affiliate-engine"
+      ]
+    },
+    {
+      "title": "Business ops",
+      "description": "Run the week: plans, reviews, money checks, the vault and client installs.",
+      "skills": [
+        "weekly-ceo-review",
         "ops-engine",
+        "analytics-engine",
+        "finance-flags",
         "vault-index",
-        "skill-mining",
         "client-install-engine"
       ]
     },
@@ -47,6 +111,15 @@
       ]
     },
     {
+      "title": "Skill building",
+      "description": "Mine, lint and publish skills.",
+      "skills": [
+        "skill-mining",
+        "skill-lint",
+        "skills-publisher"
+      ]
+    },
+    {
       "title": "Engineering",
       "description": "Read-only audits and the checks a change passes before it ships.",
       "skills": [
@@ -54,17 +127,7 @@
         "fleet-health-check",
         "docs-drift-check",
         "release-gate",
-        "orbit-roster-audit",
-        "rea-intake"
-      ]
-    },
-    {
-      "title": "Design",
-      "description": "Design-system rules, brand-safe design production and workspace scaffolding.",
-      "skills": [
-        "m3ta-design-cube",
-        "grokbot-design",
-        "board-operating-kit"
+        "orbit-roster-audit"
       ]
     }
   ]
