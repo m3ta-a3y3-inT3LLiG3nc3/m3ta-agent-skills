@@ -1,6 +1,6 @@
 ---
 name: vault-index
-description: Organize and map the the vault (Obsidian) for agents — index.md at every level, root AGENTS.md, raw/wiki/outputs inside areas, receipts folder. Use when asked to set up, organize, map, or migrate files into the vault or second brain.
+description: Organize and map the vault (Obsidian) for agents — index.md at every level, root AGENTS.md, raw/wiki/outputs inside areas, receipts folder. Use when asked to set up, organize, map, or migrate files into the vault or second brain.
 ---
 
 # Vault index (Layer 2 of the OS)

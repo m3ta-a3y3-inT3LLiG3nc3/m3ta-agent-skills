@@ -1,6 +1,6 @@
 ---
 name: release-gate
-description: The checks a change passes before it ships: tests, a secrets scan, a cold-context review, and a human yes for anything outward-facing. Use before merging, deploying or publishing.
+description: The checks a change passes before it ships — tests, a secrets scan, a cold-context review, and a human yes for anything outward-facing. Use before merging, deploying or publishing.
 ---
 
 # Release gate

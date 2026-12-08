@@ -1,6 +1,6 @@
 ---
 name: rea-intake
-description: Start a clean-room reverse-engineering (REA) study of an app the right way: public evidence only, a DNA card, an evidence index, then a spec in your own words before any code. Use when asked to study or "clone" an app.
+description: Start a clean-room reverse-engineering (REA) study of an app the right way — public evidence only, a DNA card, an evidence index, then a spec in your own words before any code. Use when asked to study or "clone" an app.
 ---
 
 # REA intake
