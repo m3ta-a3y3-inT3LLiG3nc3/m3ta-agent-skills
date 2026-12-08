@@ -1,4 +1,4 @@
-# M3ta agent skills (95 skills)
+# M3ta agent skills (96 skills)
 
 > The M3ta-OS global skills brain. Each skill is a SKILL.md with instructions an AI agent follows. Read a skill's URL to load it; follow its steps and guardrails.
 
@@ -126,3 +126,6 @@ Machine-readable catalog: https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3n
 - [fleet-health-check](https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/fleet-health-check/SKILL.md): Check one machine (local ports, scheduled jobs, logs) against a registry file and report what is down. Read-only. Use for "is everything running?", before a build or demo, or on a nightly schedule.
 - [release-gate](https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/release-gate/SKILL.md): The checks a change passes before it ships — tests, a secrets scan, a cold-context review, and a human yes for anything outward-facing. Use before merging, deploying or publishing.
 - [repo-audit](https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/repo-audit/SKILL.md): Find uncommitted work, local-only branches, detached HEADs and broken git worktrees across the working copies on a machine. Read-only. Use weekly, before a cleanup, or when asked "what is in flight?"
+
+## Other
+- [fleet-orchestrator](https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/fleet-orchestrator/SKILL.md): Global rule for any agent session — orchestrate, don't solo. Use at the start of every non-trivial job to restate the ask as a plan, split it into task cards and route each card to the best-suited bot, agent, app or IDE, while approval gates still hold.

@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills",
-  "count": 95,
+  "count": 96,
   "install_everywhere": "npx skills add m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills --skill '*' -g -a '*' -y",
   "update_everywhere": "npx skills update -g -y",
   "groups": [
@@ -321,6 +321,14 @@
         "registry.example.json",
         "scripts/fleet_health.py"
       ]
+    },
+    {
+      "name": "fleet-orchestrator",
+      "group": "Other",
+      "description": "Global rule for any agent session — orchestrate, don't solo. Use at the start of every non-trivial job to restate the ask as a plan, split it into task cards and route each card to the best-suited bot, agent, app or IDE, while approval gates still hold.",
+      "path": "skills/fleet-orchestrator/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/fleet-orchestrator/SKILL.md",
+      "files": []
     },
     {
       "name": "followup-drafter",
