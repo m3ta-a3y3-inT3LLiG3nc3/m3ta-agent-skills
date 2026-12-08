@@ -1,0 +1,800 @@
+{
+  "repo": "https://github.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills",
+  "count": 95,
+  "install_everywhere": "npx skills add m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills --skill '*' -g -a '*' -y",
+  "update_everywhere": "npx skills update -g -y",
+  "groups": [
+    "The M3ta Way",
+    "Self-healing & autonomy",
+    "Agent fleet & missions",
+    "Content",
+    "Social",
+    "Coach Meta",
+    "Publishing",
+    "Design",
+    "Reverse engineering",
+    "Growth, sales & partners",
+    "Business ops",
+    "Skill building",
+    "Engineering"
+  ],
+  "skills": [
+    {
+      "name": "account-security-sweep",
+      "group": "Business ops",
+      "description": "Weekly account and security sweep — triage sign-in, device, recovery, billing-failure and vendor-incident alerts across the stack, track credential rotations and exposed keys, and list what the user must do. Use for security alerts, \"did someone get in\", exposed key, or billing-failure notices.",
+      "path": "skills/account-security-sweep/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/account-security-sweep/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "action-card",
+      "group": "The M3ta Way",
+      "description": "Put an authority level (0–4) and a reversibility note on every action an agent proposes, so it's clear what may run alone and what needs the owner's explicit yes. Use when an agent plans actions, when building a bot or routine, or when asked \"can it do this on its own?\"",
+      "path": "skills/action-card/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/action-card/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "affiliate-disclosure",
+      "group": "Publishing",
+      "description": "Write a compliant call to action for an affiliate, referral, sponsored or gifted link — a confirmed link, a clear disclosure right next to it, and no unsupported claims. Use any time content contains an affiliate or referral link, a sponsorship, or a free product.",
+      "path": "skills/affiliate-disclosure/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/affiliate-disclosure/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "affiliate-engine",
+      "group": "Growth, sales & partners",
+      "description": "M3ta-OS affiliate and ambassador engine — product catalog, platform-eligibility and compliance gate, creator video production, link and code tracking, commissions, and partner reporting for any brand or product you promote. Use for affiliate campaigns, TikTok Shop, ambassador content, or checking whether a product can be promoted.",
+      "path": "skills/affiliate-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/affiliate-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "agent-handoff-note",
+      "group": "The M3ta Way",
+      "description": "Writes a handoff so the next agent (or the next session) can continue a task without asking the owner anything twice. Use when ending a run with work unfinished, passing work to another agent, or before a context reset.",
+      "path": "skills/agent-handoff-note/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/agent-handoff-note/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "agent-platform-audit",
+      "group": "Agent fleet & missions",
+      "description": "Weekly read-only audit of an agent platform workspace (Orbit or similar) — runs, failures, tasks, deliverables and credits observed; org changes; CRM by stage; system flags verbatim; numbered gaps carried forward; and the delta since last week. Use for a weekly platform check or before a partner or client status meeting.",
+      "path": "skills/agent-platform-audit/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/agent-platform-audit/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "agent-postmortem",
+      "group": "Self-healing & autonomy",
+      "description": "Blameless incident review for an agent or automation that did the wrong thing, did something twice, sent something it should not, or silently failed. Produces a timeline, root cause and fixes that land in skills, gates or tests. Use after any incident with real-world impact.",
+      "path": "skills/agent-postmortem/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/agent-postmortem/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "analytics-engine",
+      "group": "Business ops",
+      "description": "M3ta-OS analytics engine — pulls metrics from social, content, ads, CRM, affiliate and Claude usage into the vault, explains winners and losers, and sets next week's directives. Use for weekly reviews, KPI pulls, dashboards, or \"how are we doing\".",
+      "path": "skills/analytics-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/analytics-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "app-teardown",
+      "group": "Reverse engineering",
+      "description": "Reverse-engineer a software product from public evidence — features, user flows, onboarding, pricing and packaging, UI patterns, tech signals, integrations and positioning — into an evidence-backed teardown and a clean-room spec of what to build differently. Use when studying a competitor, an app to \"clone\", or a tool before adopting it.",
+      "path": "skills/app-teardown/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/app-teardown/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "approval-inbox",
+      "group": "The M3ta Way",
+      "description": "M3ta-OS approval inbox — gather every consequential action from bots and skills (posts, sends, spends, bookings, access changes) into one queue, present them for approve/reject/edit, and record decision and execution receipts. Use for \"what needs my approval\", clearing the queue, or routing an action for sign-off.",
+      "path": "skills/approval-inbox/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/approval-inbox/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "autonomy-ladder",
+      "group": "Self-healing & autonomy",
+      "description": "Decide how much an agent may do on its own for each kind of task (L0 suggest to L4 act and report weekly), promote on a clean track record, demote after an incident. Keeps a standing permissions file. Use when setting up an agent, when asked \"can it just do this?\", or after a postmortem.",
+      "path": "skills/autonomy-ladder/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/autonomy-ladder/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "becoming-meta-origin-story",
+      "group": "Coach Meta",
+      "description": "Write one 30–60 second chapter of the \"Becoming Meta\" origin-story series (\"Every skin I shed\" — every role was a skin, the coach is the constant), from confirmed life chapters only, with script, shot list and on-screen text. Use when making an origin-story clip or any founder story series.",
+      "path": "skills/becoming-meta-origin-story/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/becoming-meta-origin-story/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "becoming-meta-self-audit",
+      "group": "Coach Meta",
+      "description": "Process a \"Becoming Meta\" self-audit submission (5 questions plus consent, from a QR code or form) into a personal report — their words reflected back, the pattern, three reps for the next 7 days and one next step — staged for the coach's approval before anything is sent. Use when a self-audit or intake form comes in.",
+      "path": "skills/becoming-meta-self-audit/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/becoming-meta-self-audit/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "board-operating-kit",
+      "group": "Design",
+      "description": "use this to install or refresh a standard board scaffold (MEMORY.md profile, standard groups, agent map, skill map, router, approval gates) on a YouMind board or similar workspace, add-only, with a dry-run diff before any write",
+      "path": "skills/board-operating-kit/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/board-operating-kit/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "bot-builder",
+      "group": "Agent fleet & missions",
+      "description": "Design a new M3ta-OS bot or agent from a job description — persona, instruction file, tools and least-privilege scopes, approval routing, test cases and rollout. Use for \"build me a bot\", new agent, new persona agent, or rewriting a bot's prompt.",
+      "path": "skills/bot-builder/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/bot-builder/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "bot-fleet",
+      "group": "Agent fleet & missions",
+      "description": "M3ta-OS bot fleet manager — registry of every bot and agent (every assistant, persona agent and router), their instructions, access scopes, health and drift. Use for \"check my bots\", sync agent instructions, or audit bot access.",
+      "path": "skills/bot-fleet/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/bot-fleet/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "brand-asset-pack",
+      "group": "Design",
+      "description": "Plan and produce the full set of brand images a brand or persona needs across platforms — avatars, banners, covers, thumbnails templates, link-in-bio, email header, favicon, OG image — at each platform's current sizes, with naming and an export checklist. Use when launching a brand, persona or channel, or after a rebrand.",
+      "path": "skills/brand-asset-pack/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/brand-asset-pack/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "brand-engine",
+      "group": "Design",
+      "description": "M3ta-OS brand engine — keeps positioning, voice, personas, visual identity and design systems for every brand and persona (personal, business and client brands) and checks content against them. Use to define a brand, set up a persona, build a design system, or brand-check content.",
+      "path": "skills/brand-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/brand-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "claim-evidence-check",
+      "group": "The M3ta Way",
+      "description": "Decision tree that labels any claim Confirmed, Unconfirmed or PARKED before it enters a draft, a tracker or a knowledge base. Use before stating any fact, figure, credential, partner term or date in content or a deal note.",
+      "path": "skills/claim-evidence-check/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/claim-evidence-check/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "client-install-engine",
+      "group": "Business ops",
+      "description": "M3ta-OS client delivery engine for selling and installing Agentic OS builds for teammates and clients — discovery, brain-dump session, skill set, vault setup, HUD config, onboarding package, handoff and retainer tuning. Use when onboarding a client or teammate onto an agentic OS.",
+      "path": "skills/client-install-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/client-install-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "coach-meta-weekly-calendar",
+      "group": "Coach Meta",
+      "description": "Turn the Coach Meta weekly rhythm into seven ready-to-approve drafts — one theme per day, each with hook, body or 30–60 s script, CTA, channel and asset — approved in one pass. Use when planning Coach Meta's week or any coach persona's content week.",
+      "path": "skills/coach-meta-weekly-calendar/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/coach-meta-weekly-calendar/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "coach-meta",
+      "group": "Coach Meta",
+      "description": "Coach Meta (C0ach M3ta / Coach Metatron) brand and persona engine — coaching voice, content pillars, operator hydration and recovery picks, sports and youth-program partnerships, and the Coach Meta community. Use for anything Coach Meta writes, posts, pitches or plans.",
+      "path": "skills/coach-meta/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/coach-meta/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "community-engine",
+      "group": "Social",
+      "description": "Run a member community (Skool, Discord, Circle or similar) — launch kit, onboarding, weekly calls, content drops, engagement prompts, member care and churn saves. Use to launch, run or review a community.",
+      "path": "skills/community-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/community-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "connector-doctor",
+      "group": "Self-healing & autonomy",
+      "description": "Diagnose and fix broken app connections (MCP servers, Composio, Zapier, OAuth apps, CLI logins) — expired sign-ins, the wrong account, missing scopes, servers that won't start. Always confirms which account a connector acts as before any write. Use on 401/403/404 from a connector, \"not connected\", or before first use of a connector for writes.",
+      "path": "skills/connector-doctor/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/connector-doctor/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "content-cascade",
+      "group": "Content",
+      "description": "Turn one source (a video, teardown, transcript, call, or idea) into a full M3ta-OS content set — long-form outline, shorts hooks, TikTok scripts, carousel, X thread, LinkedIn post, newsletter — per brand voice. Use when asked to repurpose, cascade, or make content from something.",
+      "path": "skills/content-cascade/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/content-cascade/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "corpus-ingest",
+      "group": "Content",
+      "description": "M3ta-OS ingestion pipeline — move PDFs, links, videos, emails and notes through ingest, assimilate and vectorize into the local corpus and vault, with provenance and dedupe. Use for \"ingest this\", \"add to my brain\", batch imports, or fixing the corpus.",
+      "path": "skills/corpus-ingest/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/corpus-ingest/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "crm-stage-sync",
+      "group": "Growth, sales & partners",
+      "description": "Keep every lead's stage current in the CRM or tracker in the same run as the contact — contacted, replied, call booked, won, not a fit — then read it back before reporting. Use whenever an agent sends something to, hears from, or books someone.",
+      "path": "skills/crm-stage-sync/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/crm-stage-sync/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "decision-audit",
+      "group": "Growth, sales & partners",
+      "description": "Decision audit across ventures and partnerships — every open call (terms, roles, ownership, pricing, approvals), what's agreed in writing vs only verbal, who decides, what blocks what, and the next move. Use for \"what's still open\", partner terms, deck readiness, or before a launch or pitch.",
+      "path": "skills/decision-audit/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/decision-audit/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "design-token-extract",
+      "group": "Design",
+      "description": "Pull a design system's tokens (colors, fonts, sizes, radii, shadows, CSS variables) from a live site's public CSS or a saved stylesheet into a draft brand kit, with each value tied to where it was found. Use to start a brand kit from an existing site, audit a site against its kit, or study a reference site.",
+      "path": "skills/design-token-extract/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/design-token-extract/SKILL.md",
+      "files": [
+        "scripts/extract_tokens.py"
+      ]
+    },
+    {
+      "name": "dictate-clean",
+      "group": "The M3ta Way",
+      "description": "Clean up garbled voice-to-text or dictated instructions into a clear request, confirm the intended action back before doing anything consequential, and keep the speaker's meaning intact. Use when a message looks dictated (missing punctuation, homophones, repeated \"um\", wrong names) or comes from a voice call.",
+      "path": "skills/dictate-clean/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/dictate-clean/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "docs-drift-check",
+      "group": "Engineering",
+      "description": "Compare what an Obsidian-style vault says (wikilinks, ports, active components) with what exists, and list the gaps. Read-only. Use after an infrastructure change or weekly on your system notes.",
+      "path": "skills/docs-drift-check/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/docs-drift-check/SKILL.md",
+      "files": [
+        "scripts/docs_drift.py"
+      ]
+    },
+    {
+      "name": "edit-pipeline",
+      "group": "Content",
+      "description": "Run recorded footage through the M3ta-OS production engine — Descript import, transcription, rough cut, social clips, exports, captions, thumbnails, then queue for distribution. Use when asked to edit, cut, clip, caption, or produce a video.",
+      "path": "skills/edit-pipeline/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/edit-pipeline/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "elephant-goldfish-review",
+      "group": "The M3ta Way",
+      "description": "The Elephant–Goldfish Model (EGM) for changes that matter — the Elephant (full-context author) writes a design, a Goldfish (a fresh reviewer with no prior context) reviews only the design and the diff, then the owner approves. Includes the tier markers every change declares. Use before shipping any non-trivial change to code, agents, workflows or shared knowledge.",
+      "path": "skills/elephant-goldfish-review/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/elephant-goldfish-review/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "entity-admin",
+      "group": "Business ops",
+      "description": "Business entity and admin tracker — LLCs, EINs, fictitious names, annual reports, SAM/IRS registrations, domains and DNS, business email and admin rights, with deadlines and owners. Use for entity setup, filings, \"what's due\", domains, or admin accounts.",
+      "path": "skills/entity-admin/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/entity-admin/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "executor-handoff",
+      "group": "Agent fleet & missions",
+      "description": "For work needing several specialists, brief ONE executor agent that picks the team, gets the plan approved, assigns sub-tasks and returns one acceptance package — instead of prompting many specialists in parallel by hand. Use whenever a task would otherwise mean messaging several agents yourself.",
+      "path": "skills/executor-handoff/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/executor-handoff/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "finance-flags",
+      "group": "Business ops",
+      "description": "Read-only money check across brands — revenue by offer, campaign ROI, affiliate payout reconciliation, open invoices, subscriptions and tool spend — with a worst-first list of flags. Use for ROI questions, \"are we getting paid?\", a spend review or invoice status.",
+      "path": "skills/finance-flags/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/finance-flags/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "fleet-health-check",
+      "group": "Engineering",
+      "description": "Check one machine (local ports, scheduled jobs, logs) against a registry file and report what is down. Read-only. Use for \"is everything running?\", before a build or demo, or on a nightly schedule.",
+      "path": "skills/fleet-health-check/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/fleet-health-check/SKILL.md",
+      "files": [
+        "registry.example.json",
+        "scripts/fleet_health.py"
+      ]
+    },
+    {
+      "name": "followup-drafter",
+      "group": "Growth, sales & partners",
+      "description": "Turn open asks with a partner, client or lead into one clean follow-up message the owner can send with a tap — a short and a full version, stale items dropped, every ask answerable in writing. Use when a thread went quiet, after a meeting, or when several asks are pending with one person.",
+      "path": "skills/followup-drafter/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/followup-drafter/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "funnel-teardown",
+      "group": "Reverse engineering",
+      "description": "Map and analyze a marketing funnel end to end — ad or post, landing page, offer and price, form or checkout, follow-up emails or texts — with the copy patterns, proof and friction at each step, then write your own improved funnel plan. Use to study a competitor's funnel or audit your own before spending on ads.",
+      "path": "skills/funnel-teardown/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/funnel-teardown/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "grokbot-design",
+      "group": "Design",
+      "description": "use this when producing M3ta-OS visual design, brand, or content deliverables (brand-kit deltas, campaign briefs, asset critiques, pack regenerations, site design passes) from a bounded assignment; consumes brand-kit tokens only, stages drafts, never publishes",
+      "path": "skills/grokbot-design/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/grokbot-design/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "hook-lab",
+      "group": "Social",
+      "description": "Write, score and test the first line or first 3 seconds of posts and videos, and keep a library of hooks that won for each brand. Use before publishing any short video, carousel, thread or post, or when views drop off in the first seconds.",
+      "path": "skills/hook-lab/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/hook-lab/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "keeper-sync",
+      "group": "The M3ta Way",
+      "description": "Bank keep-worthy outputs — deliverables, decisions, records and reusable artifacts — into the vault at breakpoints and at the end of a session, deduplicated and with provenance, so nothing important lives only in a chat. Use at the end of any working session, before a handoff, or when asked to \"save this to the vault\".",
+      "path": "skills/keeper-sync/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/keeper-sync/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "knowledge-sync-preflight",
+      "group": "Agent fleet & missions",
+      "description": "Fail-closed checks before pushing skills or knowledge into a shared agent brain (Orbit, a team knowledge base, a RAG index) that every agent reads — validate, check for drift, scan for secrets and private folders, push only what changed, and record the manifest. Use before any sync of skills or knowledge to a shared system.",
+      "path": "skills/knowledge-sync-preflight/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/knowledge-sync-preflight/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "lead-batch-processor",
+      "group": "Growth, sales & partners",
+      "description": "Process a batch of contacts or leads (group exports, event lists, scraped or app exports, CSVs) — clean, dedupe against the CRM, check consent and source, tag by brand, and queue outreach for approval. Use for \"process these leads\", import contacts, or clean a list.",
+      "path": "skills/lead-batch-processor/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/lead-batch-processor/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "leadgen-engine",
+      "group": "Growth, sales & partners",
+      "description": "M3ta-OS lead generation engine for service businesses — campaign build, landing pages, ads, lead intake, speed-to-lead, appointment setting, and CPL-to-close tracking. Use for contractor lead campaigns, funnels, pipeline, or lead follow-up.",
+      "path": "skills/leadgen-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/leadgen-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "long-reports-to-docs",
+      "group": "Agent fleet & missions",
+      "description": "When an agent run will produce a long report, pack or research output, write it to a document or vault file and keep chat to a status line plus a link — protecting context windows, tokens and the record. Use for any deliverable longer than a few screens.",
+      "path": "skills/long-reports-to-docs/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/long-reports-to-docs/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "m3ta-design-cube",
+      "group": "Design",
+      "description": "use this for any M3ta-OS layout, design-system, or look-and-feel decision (grid, tokens, components, Liquid Glass surface, motion) on any surface; enforces brand-kit tokens; excludes captions, voice, and exports",
+      "path": "skills/m3ta-design-cube/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/m3ta-design-cube/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "memory-write-router",
+      "group": "The M3ta Way",
+      "description": "Decision tree for where a piece of agent knowledge should be saved — standing instruction, ratified doc, skill, learning, file or result. Use whenever an agent is about to save something and is unsure which place owns it.",
+      "path": "skills/memory-write-router/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/memory-write-router/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "meta-way-gate",
+      "group": "The M3ta Way",
+      "description": "The M3ta Way gate for any significant M3ta-OS work — Arsenal-First check, ECC/EGM/Jarvis Standard gates, approval routing, provenance, secret redaction and vault banking. Use before building, shipping or changing anything material, or when asked to run the Meta Way.",
+      "path": "skills/meta-way-gate/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/meta-way-gate/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "mission-cockpit",
+      "group": "Agent fleet & missions",
+      "description": "Run a multi-agent mission with visible stages — Waiting on you, In progress, Review, Delivered — with an executor that picks the team, an Approve Plan gate before any spend, a live timeline of agent-to-agent briefs, and long output landing in files. Use when an objective needs more than one specialist or will produce a long report.",
+      "path": "skills/mission-cockpit/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/mission-cockpit/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "newsletter-ops",
+      "group": "Publishing",
+      "description": "Plan, draft, test-send, schedule and review an email newsletter or broadcast (Kit, Beehiiv, Mailchimp or similar), with subject-line variants, a single clear CTA, compliance checks and a results review. Use for weekly newsletters, launch emails and broadcasts.",
+      "path": "skills/newsletter-ops/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/newsletter-ops/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "offer-check",
+      "group": "The M3ta Way",
+      "description": "Confirmed-only check for any money claim — price, fee, commission, discount, payout, revenue, invoice amount — before it appears in a doc, post, proposal or message. Use whenever a draft contains a number with a currency or percent sign, or mentions pricing, commission or earnings.",
+      "path": "skills/offer-check/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/offer-check/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "offer-ladder-router",
+      "group": "Growth, sales & partners",
+      "description": "Decision tree that picks the right offer for a lead or client from your ruled offer ladder (free lead magnet, entry offer, core offer, retainer), at ruled prices only, with capacity limits. Use when replying to a lead, writing a CTA, or proposing a next step to a client.",
+      "path": "skills/offer-ladder-router/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/offer-ladder-router/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "ops-engine",
+      "group": "Business ops",
+      "description": "M3ta-OS operations engine — morning plan, inbox triage, meeting notes (Fireflies), SOPs, task routing, file hygiene and receipts across all businesses. Use for plan today, inbox brief, meeting follow-ups, SOP writing, or \"get me organized\".",
+      "path": "skills/ops-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/ops-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "orbit-roster-audit",
+      "group": "Agent fleet & missions",
+      "description": "Audit an agent roster (Orbit or similar) for agents that never ran, never produced a result, look stuck in \"running\", have no project, or share a name; propose a keep/merge/retire list. Read-only. Use monthly or when the agent list feels bloated.",
+      "path": "skills/orbit-roster-audit/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/orbit-roster-audit/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "outlier-remix",
+      "group": "Social",
+      "description": "Find posts and videos that performed far above their creator's normal in your niche, break down why each worked, and make an original version for your brand. Use for content ideas that are already proven, or when a channel needs a reset.",
+      "path": "skills/outlier-remix/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/outlier-remix/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "partner-coached-content",
+      "group": "Growth, sales & partners",
+      "description": "Draft content about a partner's product as their coach or agency partner — one lane (education, proof or story), real product surfaces only, every claim labeled, packaged for the partner's pre-release review and then the owner's final yes. Use for co-marketing, partner walkthroughs or \"how I run my business on <partner's product>\" content.",
+      "path": "skills/partner-coached-content/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/partner-coached-content/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "partner-engine",
+      "group": "Growth, sales & partners",
+      "description": "Run partnerships and affiliate or co-marketing deals cleanly — a partner card per partner, terms that must be in writing before work or money moves, open asks, reviews and a status sweep. Use when starting, reviewing or following up on any partnership, sponsorship, affiliate deal or co-branded project.",
+      "path": "skills/partner-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/partner-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "persona-engine",
+      "group": "Social",
+      "description": "Define and run several personas or brand voices consistently, each with its own voice, platforms, pillars and calendar, and keep them from bleeding into each other. Use to create a persona, write as a persona, or plan a persona's week.",
+      "path": "skills/persona-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/persona-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "prompt-pack-builder",
+      "group": "Agent fleet & missions",
+      "description": "Assemble an agent or role prompt \"pack\" — role, audience, inputs, outputs, tool bindings by name, constraints, templates and eval checks — validate it, version it in the vault as a draft, and hand it for review. Use when creating or revising an agent's instructions, a role prompt, or a reusable prompt kit.",
+      "path": "skills/prompt-pack-builder/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/prompt-pack-builder/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "publish-gate-decision",
+      "group": "The M3ta Way",
+      "description": "Decision tree that sorts any outward action into low, medium or high risk and says whether an agent may proceed. Use before any publish, post, send, spend, clone, live config change or social account change.",
+      "path": "skills/publish-gate-decision/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/publish-gate-decision/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "publish-pipeline",
+      "group": "Publishing",
+      "description": "Take a piece of content from draft to live and measured — checks (facts, brand, disclosure, accessibility), approval, scheduling, a read-back that it is actually live and correct, then 24-hour and 7-day results. Use for any post, video, article, newsletter or page going public.",
+      "path": "skills/publish-pipeline/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/publish-pipeline/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "rea-intake",
+      "group": "Reverse engineering",
+      "description": "Start a clean-room reverse-engineering (REA) study of an app the right way — public evidence only, a DNA card, an evidence index, then a spec in your own words before any code. Use when asked to study or \"clone\" an app.",
+      "path": "skills/rea-intake/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/rea-intake/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "release-gate",
+      "group": "Engineering",
+      "description": "The checks a change passes before it ships — tests, a secrets scan, a cold-context review, and a human yes for anything outward-facing. Use before merging, deploying or publishing.",
+      "path": "skills/release-gate/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/release-gate/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "repo-audit",
+      "group": "Engineering",
+      "description": "Find uncommitted work, local-only branches, detached HEADs and broken git worktrees across the working copies on a machine. Read-only. Use weekly, before a cleanup, or when asked \"what is in flight?\"",
+      "path": "skills/repo-audit/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/repo-audit/SKILL.md",
+      "files": [
+        "scripts/repo_audit.py"
+      ]
+    },
+    {
+      "name": "repo-teardown",
+      "group": "Reverse engineering",
+      "description": "Break down a GitHub repository before you fork, run or build on it — what it does, architecture, how to run it, quality and activity, license, security smells, and exactly how it would plug into your stack. Use when you find or fork an interesting repo, or before adopting an open-source tool.",
+      "path": "skills/repo-teardown/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/repo-teardown/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "reputation-engine",
+      "group": "Social",
+      "description": "Reviews and reputation for a local or service business — review requests after jobs, review and mention monitoring, reply drafts, testimonial capture and a monthly scorecard. Use for reviews, testimonials, mentions, or \"what are people saying about us?\"",
+      "path": "skills/reputation-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/reputation-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "research-engine",
+      "group": "Growth, sales & partners",
+      "description": "M3ta-OS research engine — deep, cited research on markets, competitors, products, tools, regulations and audiences for any brand, saved to the vault as wiki notes. Use for market research, competitor analysis, tool comparisons, compliance checks, or \"research X\".",
+      "path": "skills/research-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/research-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "resume-check",
+      "group": "Self-healing & autonomy",
+      "description": "Before continuing work after a long pause, a context reset, a handoff or a restarted session, re-verify the current state, find what changed, and avoid redoing anything that already happened. Use when a session resumes after hours or days, or when earlier tool results are no longer visible.",
+      "path": "skills/resume-check/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/resume-check/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "revenue-swarm",
+      "group": "Growth, sales & partners",
+      "description": "Approval-gated revenue operations with a small team of agent roles — Lead Scout, Offer Crafter, Outreach Drafter, Proposal Builder, Delivery, Follow-up Tracker and a Commander — that prepare pipeline and cash moves while a human sends everything. Use when the goal is first cash, pipeline movement, selling an audit or setup package, or batching revenue content.",
+      "path": "skills/revenue-swarm/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/revenue-swarm/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "review-pipeline",
+      "group": "Publishing",
+      "description": "Move any piece of work that needs outside review (a partner's sign-off, a client approval, a legal or brand check) through clear states, so nothing stalls silently — script missing, in hand, review sent, in review, feedback applied, final yes, live. Use for partner videos, client deliverables, co-branded content or anything awaiting someone else's approval.",
+      "path": "skills/review-pipeline/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/review-pipeline/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "routine-builder",
+      "group": "Self-healing & autonomy",
+      "description": "Turn work done by hand more than twice into a scheduled routine with clear inputs, a health check, receipts, quiet hours, a budget and an off switch. Use when asked to automate, schedule, or \"do this every week\".",
+      "path": "skills/routine-builder/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/routine-builder/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "run-receipts",
+      "group": "Self-healing & autonomy",
+      "description": "The receipt every skill and agent run writes, plus a ledger summary — what ran, what changed, what failed and why. Use at the end of any run, when a skill says \"write a receipt\", or to answer \"what did the agents do this week?\"",
+      "path": "skills/run-receipts/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/run-receipts/SKILL.md",
+      "files": [
+        "scripts/receipt.py"
+      ]
+    },
+    {
+      "name": "sales-engine",
+      "group": "Growth, sales & partners",
+      "description": "M3ta-OS sales engine — offers, pricing ladders, call prep, proposals, follow-ups, objection handling and pipeline reviews for service partners, Agentic OS install clients, and other client work. Use for proposals, sales scripts, deal follow-up, or pipeline review.",
+      "path": "skills/sales-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/sales-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "self-heal-loop",
+      "group": "Self-healing & autonomy",
+      "description": "When a step, tool, connector or scheduled run fails, classify the failure, apply one bounded fix, verify it, roll back if it did not work, and record the lesson. Use on any error during agent work, or to review a failing routine.",
+      "path": "skills/self-heal-loop/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/self-heal-loop/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "skill-anneal",
+      "group": "Self-healing & autonomy",
+      "description": "Self-annealing for skills — read receipts, failures and human corrections, propose small edits to a SKILL.md, test them on saved cases, and keep only changes that do better. Use weekly, after repeated failures, or when the same correction has been given twice.",
+      "path": "skills/skill-anneal/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/skill-anneal/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "skill-lint",
+      "group": "Skill building",
+      "description": "Check skills before they ship — YAML frontmatter parses, name matches its folder, description says when to use it, referenced scripts and files exist, no secrets, and the skills.sh.json groups match real skills. Use before committing, publishing or annealing any skill.",
+      "path": "skills/skill-lint/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/skill-lint/SKILL.md",
+      "files": [
+        "scripts/skill_lint.py"
+      ]
+    },
+    {
+      "name": "skill-mining",
+      "group": "Skill building",
+      "description": "Mine new skills and automations from a long brain-dump of the user's day plus their recent Claude usage, for one brand or business at a time. Use when asked to create skills from how I work, build my skill backbone, or onboard someone to M3ta-OS.",
+      "path": "skills/skill-mining/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/skill-mining/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "skill-router",
+      "group": "Self-healing & autonomy",
+      "description": "Pick the right skill (or chain of skills) for a request from the installed catalog, and say which skill is missing when none fits. Use as the front door for vague requests, voice commands, HUD buttons, or when several skills could apply.",
+      "path": "skills/skill-router/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/skill-router/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "skills-publisher",
+      "group": "Skill building",
+      "description": "Take skills from a private repo or plugin and publish a clean public skills repo — pick skills, strip private details, convert other formats to SKILL.md, group them in skills.sh.json, lint, push and confirm they install and appear on skills.sh. Use when asked to share, open-source or list skills on skills.sh.",
+      "path": "skills/skills-publisher/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/skills-publisher/SKILL.md",
+      "files": [
+        "scripts/private_scan.py"
+      ]
+    },
+    {
+      "name": "social-engine",
+      "group": "Social",
+      "description": "M3ta-OS social media marketing engine — content calendar, posting drafts, community replies, trend riding, and performance loops across YouTube, TikTok, Instagram, X, LinkedIn and newsletter for each brand and persona. Use for social strategy, calendars, scheduling, or engagement.",
+      "path": "skills/social-engine/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/social-engine/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "source-intel",
+      "group": "Content",
+      "description": "Universal intel engine — turn any URL or file (YouTube or other video, web page, landing page, GitHub repo, podcast, PDF, social post) into a structured intel brief, extracted prompts and methods, and generated M3ta-OS assets (skills, workflows, agents, bots, content). Use when asked to break down, extract from, learn from, or build from a source that is not only a video.",
+      "path": "skills/source-intel/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/source-intel/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "sovereign-stack",
+      "group": "Business ops",
+      "description": "Plan sovereign, self-hosted replacements for SaaS tools in M3ta-OS or a client stack — needs, open-source and self-hosted options, cost and risk, data migration and cutover. Use for \"self-host this\", \"replace X\", a sovereign rebuild, or sovereign-audit recommendations.",
+      "path": "skills/sovereign-stack/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/sovereign-stack/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "spec-first-build",
+      "group": "Agent fleet & missions",
+      "description": "Use when starting a new build in Antigravity or Claude Code from a rough idea: interview, write a spec to the vault, then run a goal-driven build with critics.",
+      "path": "skills/spec-first-build/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/spec-first-build/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "thumbnail-lab",
+      "group": "Design",
+      "description": "Design video thumbnails that get clicked — concepts tied to the title, 3 variants per video, readable at phone size, consistent with the brand — and track which ones win. Use for any YouTube or long-form video, or when a video's click-through rate is low.",
+      "path": "skills/thumbnail-lab/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/thumbnail-lab/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "trend-radar",
+      "group": "Social",
+      "description": "Scan for trends worth riding — rising topics, formats, sounds, tools and news in each brand's niche — score each for fit, timing and risk, and turn the good ones into angles. Use daily or weekly for content planning, or when asked \"what should we post about?\"",
+      "path": "skills/trend-radar/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/trend-radar/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "tutorial-builder",
+      "group": "Content",
+      "description": "Build a recordable tutorial (script, shot list, on-screen prompts, checklist, lead magnet) from a teardown, a build we did in M3ta-OS, or a workflow. Use when asked to make a tutorial, walkthrough, course module, or \"how I built it\" video.",
+      "path": "skills/tutorial-builder/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/tutorial-builder/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "vault-index",
+      "group": "Business ops",
+      "description": "Organize and map the vault (Obsidian) for agents — index.md at every level, root AGENTS.md, raw/wiki/outputs inside areas, receipts folder. Use when asked to set up, organize, map, or migrate files into the vault or second brain.",
+      "path": "skills/vault-index/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/vault-index/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "video-teardown",
+      "group": "Content",
+      "description": "Break down a YouTube or other video into transcript, key frames, architecture, UI/UX, setup steps, methods and sales strategy, then map it onto M3ta-OS and turn it into content and tutorials. Use when asked to audit, scrape, analyze, break down or \"read\" a video.",
+      "path": "skills/video-teardown/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/video-teardown/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "visual-qa",
+      "group": "Design",
+      "description": "Check a page, landing page or app screen the way a picky designer would — screenshots at phone, tablet and desktop widths, color contrast, type, spacing, alignment, broken images, console errors and brand-kit tokens — and return a ranked defect list. Use before launching or handing off any page, or after a redesign.",
+      "path": "skills/visual-qa/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/visual-qa/SKILL.md",
+      "files": [
+        "scripts/contrast_check.py"
+      ]
+    },
+    {
+      "name": "voice-studio",
+      "group": "Coach Meta",
+      "description": "M3ta-OS voice studio — the user's own voice clone and audio brand (a local voice tool): recording protocol, scripts, consent record, model training notes, voice use rules, and voiceovers for Th3 M3ta Way, M3ta-OS and Coach Meta content. Use for voice clone setup, recording sessions, or making a voiceover.",
+      "path": "skills/voice-studio/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/voice-studio/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "weekly-ceo-review",
+      "group": "Business ops",
+      "description": "One-page weekly review across every brand or business — scoreboard vs last week and target, last week's priorities, wins, problems, decisions needed, and next week's top 3 per brand. Use for the weekly review, \"where are we at?\", or planning the week.",
+      "path": "skills/weekly-ceo-review/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/weekly-ceo-review/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "weekly-rituals",
+      "group": "Business ops",
+      "description": "Run the M3ta-OS weekly rituals — Monday Creator Commerce, Monday Weekly Upgrade, the recurring Partner Sweep and Friday Triage — each as a short, timeboxed checklist with an output. Use when one of those calendar blocks starts or the user says \"run creator commerce\", \"weekly upgrade\", \"partner sweep\" or \"Friday triage\".",
+      "path": "skills/weekly-rituals/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/weekly-rituals/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "youth-program-ops",
+      "group": "Coach Meta",
+      "description": "Run youth sports programs end to end — flag football camps, leagues and youth officials programs: planning, registration forms, waivers, parent comms, staffing, grants and sponsors. Use for camps, registration, waivers, league setup, or grant applications .",
+      "path": "skills/youth-program-ops/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/youth-program-ops/SKILL.md",
+      "files": []
+    },
+    {
+      "name": "youtube-growth-agent",
+      "group": "Content",
+      "description": "A YouTube operator loop — find outlier videos in the niche, interview the creator in their own voice, draft title and script that each deliver one complete free win, then draft the description from the transcript and a thumbnail brief for the human to film and approve. Use for planning or packaging YouTube videos.",
+      "path": "skills/youtube-growth-agent/SKILL.md",
+      "url": "https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/skills/youtube-growth-agent/SKILL.md",
+      "files": []
+    }
+  ]
+}

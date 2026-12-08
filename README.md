@@ -15,6 +15,29 @@ npx skills add m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills --skill self-heal-loop
 npx skills add m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills --list
 ```
 
+## Global skills brain: every agent, every machine
+
+This repo is the M3ta-OS global skills brain. One command installs every skill once into `~/.agents/skills` and links it into each AI agent's own skills folder: Claude Code, Codex, Cursor, Cline, Gemini CLI, Antigravity, GitHub Copilot, Windsurf, OpenClaw, Amp and about 70 more.
+
+```bash
+# install or refresh everything, for every agent on this machine
+bash <(curl -fsSL https://raw.githubusercontent.com/m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills/main/scripts/install-everywhere.sh)
+
+# or directly with the skills CLI
+npx skills add m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills --skill '*' -g -a '*' -y
+
+# keep it current (run daily or after each push)
+npx skills update -g -y
+```
+
+For models and tools that don't install skills (chat apps, API agents, custom bots, RAG indexes):
+
+- **`llms.txt`**: a plain index of every skill with a direct link, written for language models to read.
+- **`catalog.json`**: the same index, machine-readable (name, group, description, raw URL, bundled files).
+- Each skill's raw URL can be fetched and placed in a system prompt or knowledge base.
+
+After adding or editing skills, run `python3 scripts/build_catalog.py`, then run skill-lint, then push.
+
 ## What's inside
 
 | Group | Skills |
