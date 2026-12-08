@@ -3,6 +3,23 @@
   "notGrouped": "bottom",
   "groupings": [
     {
+      "title": "The M3ta Way",
+      "description": "The house gate and rules every piece of work runs through: reuse first, EGM review, action levels, approvals, confirmed-only claims, banking to the vault.",
+      "skills": [
+        "meta-way-gate",
+        "elephant-goldfish-review",
+        "action-card",
+        "approval-inbox",
+        "offer-check",
+        "claim-evidence-check",
+        "publish-gate-decision",
+        "keeper-sync",
+        "memory-write-router",
+        "agent-handoff-note",
+        "dictate-clean"
+      ]
+    },
+    {
       "title": "Self-healing & autonomy",
       "description": "Agents that notice failures, fix what is safe, learn from receipts and earn more freedom over time.",
       "skills": [
@@ -18,14 +35,32 @@
       ]
     },
     {
+      "title": "Agent fleet & missions",
+      "description": "Build bots, run multi-agent missions through one executor, and keep the fleet and shared brain healthy.",
+      "skills": [
+        "mission-cockpit",
+        "executor-handoff",
+        "long-reports-to-docs",
+        "bot-builder",
+        "bot-fleet",
+        "prompt-pack-builder",
+        "spec-first-build",
+        "knowledge-sync-preflight",
+        "agent-platform-audit",
+        "orbit-roster-audit"
+      ]
+    },
+    {
       "title": "Content",
-      "description": "Turn videos, sources and builds into content, tutorials and edited video.",
+      "description": "Turn videos, sources and builds into content, tutorials, YouTube videos and a searchable brain.",
       "skills": [
         "content-cascade",
         "source-intel",
         "video-teardown",
+        "youtube-growth-agent",
         "tutorial-builder",
-        "edit-pipeline"
+        "edit-pipeline",
+        "corpus-ingest"
       ]
     },
     {
@@ -39,6 +74,18 @@
         "persona-engine",
         "community-engine",
         "reputation-engine"
+      ]
+    },
+    {
+      "title": "Coach Meta",
+      "description": "The Coach Meta brand: weekly rhythm, origin-story series, self-audit intake, youth programs and voice.",
+      "skills": [
+        "coach-meta",
+        "coach-meta-weekly-calendar",
+        "becoming-meta-origin-story",
+        "becoming-meta-self-audit",
+        "youth-program-ops",
+        "voice-studio"
       ]
     },
     {
@@ -76,38 +123,37 @@
       ]
     },
     {
-      "title": "Growth & sales",
-      "description": "Research, leads, offers, follow-ups and a CRM that stays current.",
+      "title": "Growth, sales & partners",
+      "description": "Leads, offers, outreach, proposals, partnerships and a CRM that stays current.",
       "skills": [
-        "research-engine",
+        "revenue-swarm",
         "leadgen-engine",
+        "lead-batch-processor",
         "sales-engine",
         "offer-ladder-router",
         "followup-drafter",
         "crm-stage-sync",
-        "affiliate-engine"
+        "partner-engine",
+        "partner-coached-content",
+        "decision-audit",
+        "affiliate-engine",
+        "research-engine"
       ]
     },
     {
       "title": "Business ops",
-      "description": "Run the week: plans, reviews, money checks, the vault and client installs.",
+      "description": "Run the week: rituals, reviews, money, entities, security, self-hosting, the vault and client installs.",
       "skills": [
         "weekly-ceo-review",
+        "weekly-rituals",
         "ops-engine",
         "analytics-engine",
         "finance-flags",
+        "entity-admin",
+        "account-security-sweep",
+        "sovereign-stack",
         "vault-index",
         "client-install-engine"
-      ]
-    },
-    {
-      "title": "Agent governance",
-      "description": "Decision trees that keep agents honest, gated and easy to hand off.",
-      "skills": [
-        "claim-evidence-check",
-        "publish-gate-decision",
-        "memory-write-router",
-        "agent-handoff-note"
       ]
     },
     {
@@ -126,8 +172,7 @@
         "repo-audit",
         "fleet-health-check",
         "docs-drift-check",
-        "release-gate",
-        "orbit-roster-audit"
+        "release-gate"
       ]
     }
   ]

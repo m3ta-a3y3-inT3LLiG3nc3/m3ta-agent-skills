@@ -1,6 +1,6 @@
 # M3ta agent skills
 
-62 agent skills from **M3ta-OS**, an agentic operating system for running several businesses with AI agents. Each folder in `skills/` is one skill with a `SKILL.md`. They work with Claude Code, Cursor, Codex and other agents that read skills.
+95 agent skills from **M3ta-OS**, an agentic operating system for running several businesses with AI agents. Each folder in `skills/` is one skill with a `SKILL.md`. They work with Claude Code, Cursor, Codex and other agents that read skills.
 
 ## Install
 
@@ -19,22 +19,24 @@ npx skills add m3ta-a3y3-inT3LLiG3nc3/m3ta-agent-skills --list
 
 | Group | Skills |
 | --- | --- |
+| The M3ta Way | meta-way-gate · elephant-goldfish-review · action-card · approval-inbox · offer-check · claim-evidence-check · publish-gate-decision · keeper-sync · memory-write-router · agent-handoff-note · dictate-clean |
 | Self-healing & autonomy | self-heal-loop · run-receipts · skill-anneal · agent-postmortem · autonomy-ladder · connector-doctor · resume-check · routine-builder · skill-router |
-| Content | content-cascade · source-intel · video-teardown · tutorial-builder · edit-pipeline |
+| Agent fleet & missions | mission-cockpit · executor-handoff · long-reports-to-docs · bot-builder · bot-fleet · prompt-pack-builder · spec-first-build · knowledge-sync-preflight · agent-platform-audit · orbit-roster-audit |
+| Content | content-cascade · source-intel · video-teardown · youtube-growth-agent · tutorial-builder · edit-pipeline · corpus-ingest |
 | Social | social-engine · hook-lab · trend-radar · outlier-remix · persona-engine · community-engine · reputation-engine |
+| Coach Meta | coach-meta · coach-meta-weekly-calendar · becoming-meta-origin-story · becoming-meta-self-audit · youth-program-ops · voice-studio |
 | Publishing | publish-pipeline · affiliate-disclosure · newsletter-ops · review-pipeline |
 | Design | m3ta-design-cube · design-token-extract · visual-qa · brand-asset-pack · thumbnail-lab · brand-engine · grokbot-design · board-operating-kit |
 | Reverse engineering | app-teardown · funnel-teardown · repo-teardown · rea-intake |
-| Growth & sales | research-engine · leadgen-engine · sales-engine · offer-ladder-router · followup-drafter · crm-stage-sync · affiliate-engine |
-| Business ops | weekly-ceo-review · ops-engine · analytics-engine · finance-flags · vault-index · client-install-engine |
-| Agent governance | claim-evidence-check · publish-gate-decision · memory-write-router · agent-handoff-note |
+| Growth, sales & partners | revenue-swarm · leadgen-engine · lead-batch-processor · sales-engine · offer-ladder-router · followup-drafter · crm-stage-sync · partner-engine · partner-coached-content · decision-audit · affiliate-engine · research-engine |
+| Business ops | weekly-ceo-review · weekly-rituals · ops-engine · analytics-engine · finance-flags · entity-admin · account-security-sweep · sovereign-stack · vault-index · client-install-engine |
 | Skill building | skill-mining · skill-lint · skills-publisher |
-| Engineering | repo-audit · fleet-health-check · docs-drift-check · release-gate · orbit-roster-audit |
+| Engineering | repo-audit · fleet-health-check · docs-drift-check · release-gate |
 
 ## How they fit together
 
 ```
-request ─► skill-router ─► the right skill (or chain)
+request ─► meta-way-gate ─► skill-router ─► the right skill (or chain)
                                │
                                ├─ outward action? ─► publish-gate-decision / autonomy-ladder
                                ├─ failure?        ─► self-heal-loop ─► (repeat) agent-postmortem
@@ -43,6 +45,7 @@ request ─► skill-router ─► the right skill (or chain)
 
 - **run-receipts** is the backbone: every skill writes one, and `receipt.py summary` shows which skills fail or get corrected most.
 - **skill-anneal** turns those receipts and your corrections into small, tested edits to the skills themselves.
+- **meta-way-gate** wraps significant work: reuse first, EGM review (elephant-goldfish-review), action levels (action-card), approvals (approval-inbox), and banking results to the vault (keeper-sync).
 - **autonomy-ladder** lets agents earn more freedom on a clean track record and drops them back after an incident.
 
 ## Scripts (Python 3, standard library)
