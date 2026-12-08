@@ -31,7 +31,8 @@
         "connector-doctor",
         "resume-check",
         "routine-builder",
-        "skill-router"
+        "skill-router",
+        "fleet-orchestrator"
       ]
     },
     {
